@@ -1,5 +1,3 @@
-# Notesploy
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./brand/notesploy-lockup-white.svg">
   <img src="./brand/notesploy-lockup-black.svg" width="176" height="37" alt="Notesploy logo">
